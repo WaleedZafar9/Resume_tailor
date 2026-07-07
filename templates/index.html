@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Resume Tailor</title>
+    <style>
+        body {
+            background-color: #1a1a2e;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .container {
+            background-color: #16213e;
+            padding: 40px;
+            border-radius: 12px;
+            width: 100%;
+            max-width: 600px;
+        }
+        h1 {
+            text-align: center;
+            color: #00d4ff;
+            margin-bottom: 30px;
+        }
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+            color: #a0aec0;
+        }
+        input[type="file"], textarea, select {
+            width: 100%;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #2d3748;
+            background-color: #0f3460;
+            color: #ffffff;
+            margin-bottom: 20px;
+            box-sizing: border-box;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #00d4ff;
+            color: #1a1a2e;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #00b8d9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>AI Resume Tailor</h1>
+        <form action="/" method="POST" enctype="multipart/form-data">
+            <label>Upload your resume (PDF):</label>
+            <input type="file" name="resume" accept=".pdf" required>
+
+            <label>Paste the job description:</label>
+            <textarea name="job_description" rows="8" required></textarea>
+
+            <button type="submit">Generate Tailored Resume</button>
+        </form>
+    </div>
+</body>
+</html>
